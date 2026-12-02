@@ -1,22 +1,28 @@
-import type { MetaFunction } from "react-router";
+import type { LinksFunction, MetaFunction } from "react-router";
 import { useLoaderData } from "react-router";
+import { SiteHeader } from "../components/SiteHeader";
 
 export const meta: MetaFunction = () => [{ title: "Privacy policy – ReelStage" }];
 
-// Draft privacy policy. Set SUPPORT_EMAIL and COMPANY_NAME in Render, and review the text before submitting to Meta and Shopify.
-const UPDATED = "12 November 2026";
+const UPDATED = "2 December 2026";
+
+export const links: LinksFunction = () => [
+  { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" },
+];
 
 export const loader = () => ({
   contact: process.env.SUPPORT_EMAIL || "support@example.com",
-  company: process.env.COMPANY_NAME || "the ReelStage team",
+  company: process.env.COMPANY_NAME || "Virasat Patola Emporium",
 });
 
 export default function Privacy() {
   const { contact: CONTACT, company } = useLoaderData<typeof loader>();
   const h2 = { fontSize: 20, marginTop: 32 } as const;
   return (
-    <main style={{ maxWidth: 760, margin: "0 auto", padding: "48px 20px", fontFamily: "system-ui, sans-serif", lineHeight: 1.65, color: "#222" }}>
-      <h1 style={{ fontSize: 30 }}>Privacy policy – ReelStage</h1>
+    <div style={{ background: "#FBF7F2", minHeight: "100vh", color: "#2B1A1D" }}>
+    <SiteHeader contact={CONTACT} />
+    <main style={{ maxWidth: 760, margin: "0 auto", padding: "40px 20px 48px", fontFamily: "Inter, system-ui, sans-serif", lineHeight: 1.65 }}>
+      <h1 style={{ fontSize: 30, fontFamily: "Lora, Georgia, serif", color: "#4E1521", lineHeight: 1.25 }}>Privacy policy – ReelStage</h1>
       <p>Last updated: {UPDATED}</p>
       <p>
         ReelStage (“the app”), operated by {company}, lets Shopify merchants show reels from their own Instagram professional account on their
@@ -50,8 +56,8 @@ export default function Privacy() {
 
       <h2 style={h2}>Storage and security</h2>
       <p>
-        Data is stored in a secured database. Instagram access tokens are encrypted (AES-256). The app is hosted on Render and
-        the database on Neon, both using encrypted connections.
+        Data is stored in a secured database. Instagram access tokens are encrypted (AES-256). The app runs on our own private server (Hostinger, Malaysia) and
+        the database on Neon (Singapore), both using encrypted connections.
       </p>
 
       <h2 style={h2}>How long we keep it</h2>
@@ -71,8 +77,16 @@ export default function Privacy() {
 
       <h2 style={h2}>Contact</h2>
       <p>
-        Questions about this policy: <a href={`mailto:${CONTACT}`}>{CONTACT}</a>
+        See also the <a href={`${import.meta.env.BASE_URL}terms`}>terms of use</a>. Questions about this policy: <a href={`mailto:${CONTACT}`}>{CONTACT}</a>
+      </p>
+
+      <p style={{ marginTop: 40, color: "#666", fontSize: 14 }}>
+        Instagram is a trademark of Meta Platforms, Inc. ReelStage uses Meta’s API, but is not endorsed or certified by Meta.
+      </p>
+      <p style={{ marginTop: 32 }}>
+        <a href={import.meta.env.BASE_URL} style={{ color: "#661F2D", fontWeight: 600 }}>← Back to home page</a>
       </p>
     </main>
+    </div>
   );
 }

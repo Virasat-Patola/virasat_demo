@@ -11,6 +11,7 @@ export default function App() {
           rel="stylesheet"
           href="https://cdn.shopify.com/static/fonts/inter/v4/styles.css"
         />
+        <link rel="icon" href={`${import.meta.env.BASE_URL}favicon.ico`} sizes="any" />
         <Meta />
         <Links />
       </head>
