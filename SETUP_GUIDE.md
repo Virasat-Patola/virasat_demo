@@ -1,6 +1,27 @@
 # ReelStage – setup guide
 
-Same setup as Store Sync: **GitHub → Render (app) + Neon (database)**. Never paste secrets into chat or commit them.
+The app now runs on **Coolify (Hostinger VPS)** in a folder of the main website: **https://www.vpcommerce.tech/reelstage**
+(`BASE_PATH` = `/reelstage`). The database stays on Neon. Never paste secrets into chat or commit them.
+Sections 1–7 below are the original Render setup; for the move, follow **Moving to Coolify** first.
+
+## Moving to Coolify (www.vpcommerce.tech/reelstage)
+1. **Coolify → + New → Application → GitHub** → this repo, branch `main`, build pack **Dockerfile**, port **3000**.
+   Domain `https://www.vpcommerce.tech` with path `/reelstage` (Advanced → path prefixes: keep paths as-is, like the other apps).
+2. **Environment variables**: copy every value from Render, and change these two:
+   - `BASE_PATH` = `/reelstage` (tick **available during build** and **at runtime**)
+   - `SHOPIFY_APP_URL` = `https://www.vpcommerce.tech/reelstage`
+   Keep `DATABASE_URL` (same Neon database) and **the same `TOKEN_ENCRYPTION_KEY`**, so saved Instagram logins keep working.
+3. **Deploy**, then check `https://www.vpcommerce.tech/reelstage/privacy` opens.
+4. **Shopify**: push the new addresses (application URL, login and webhooks) with
+   `npx @shopify/cli@latest app deploy` and release the version.
+5. **Meta app** (no new review needed):
+   - **App settings → Basic**: App domain `www.vpcommerce.tech`; Privacy Policy URL `https://www.vpcommerce.tech/reelstage/privacy`.
+   - **Facebook Login for Business → Settings**: add `https://www.vpcommerce.tech/reelstage/instagram/callback`
+     (keep the Render one until the move is done); Deauthorize `…/reelstage/instagram/deauthorize`;
+     Data deletion `…/reelstage/instagram/data-deletion`.
+6. **cron-job.org** (if used): change the address to `https://www.vpcommerce.tech/reelstage/cron/sync?key=<CRON_SECRET>`.
+7. Open the app in the test store, connect Instagram, re-save the reels (so their links use the new address), and check
+   the store. Then switch off the Render service.
 
 ## 1. Shopify Partner app
 1. partners.shopify.com → **Apps → Create app → Create app manually**, name **ReelStage**.

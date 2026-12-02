@@ -1,4 +1,7 @@
 FROM node:22-alpine
+# Folder the app is served from. Empty = the default in base-path.mjs (/reelstage).
+ARG BASE_PATH
+ENV BASE_PATH=${BASE_PATH}
 RUN apk add --no-cache openssl
 
 EXPOSE 3000

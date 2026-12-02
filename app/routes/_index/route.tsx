@@ -8,7 +8,8 @@ import styles from "./styles.module.css";
 export const loader = async ({ request }: LoaderFunctionArgs) => {
   const url = new URL(request.url);
 
-  if (url.searchParams.get("shop")) {
+  // Opened inside Shopify admin (or from the install flow): go to the app, not this page.
+  if (["shop", "host", "id_token", "embedded", "hmac"].some((k) => url.searchParams.get(k))) {
     throw redirect(`/app?${url.searchParams.toString()}`);
   }
 
@@ -47,7 +48,7 @@ export default function App() {
           </li>
         </ul>
         <p className={styles.text}>
-          <a href="/privacy">Privacy policy</a>
+          <a href={`${import.meta.env.BASE_URL}privacy`}>Privacy policy</a>
         </p>
       </div>
     </div>
