@@ -16,11 +16,11 @@ export function SiteHeader({ contact }: { contact?: string }) {
     <header className="vh">
       <style>{CSS}</style>
       <div className="vh-in">
-        <a href={B} className="vh-brand" aria-label="ReelStage, home page">
-          <img src={`${B}favicon.ico`} alt="" width={44} height={44} />
+        <a href={B} className="vh-brand" aria-label="VP-ReelStage, home page">
+          <img src={`${B}logo-512.png`} alt="" width={44} height={44} />
           <span className="vh-name">
             <span className="vh-title">
-              <b>Reel</b>Stage
+              <b>VP</b>-ReelStage
             </span>
             <span className="vh-sub">Instagram reels for Shopify</span>
           </span>

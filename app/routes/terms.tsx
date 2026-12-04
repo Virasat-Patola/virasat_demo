@@ -2,7 +2,7 @@ import type { LinksFunction, MetaFunction } from "react-router";
 import { useLoaderData } from "react-router";
 import { SiteHeader } from "../components/SiteHeader";
 
-const NAME = "ReelStage";
+const NAME = "VP-ReelStage";
 export const meta: MetaFunction = () => [{ title: `Terms of use – ${NAME}` }];
 
 const UPDATED = "2 December 2026";
@@ -63,7 +63,7 @@ export default function Terms() {
       </p>
 
       <p style={{ marginTop: 40, color: "#666", fontSize: 14 }}>
-        Instagram is a trademark of Meta Platforms, Inc. ReelStage uses Meta’s API, but is not endorsed or certified by Meta.
+        Instagram is a trademark of Meta Platforms, Inc. VP-ReelStage uses Meta’s API, but is not endorsed or certified by Meta.
       </p>
       <p style={{ marginTop: 32 }}>
         <a href={import.meta.env.BASE_URL} style={{ color: "#661F2D", fontWeight: 600 }}>← Back to home page</a>

@@ -1,8 +1,8 @@
 # Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
 
-# Client ID of the "ReelStage" app in the Shopify Partner dashboard.
+# Client ID of the "VP-ReelStage" app in the Shopify Partner dashboard.
 client_id = "a5807ba47bde49efc2eba2b550755cf9"
-name = "ReelStage"
+name = "VP-ReelStage"
 handle = "reelstage"
 embedded = true
 # The app lives in a folder on the main website (BASE_PATH = /reelstage). It opens straight on the app screens.

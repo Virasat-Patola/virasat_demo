@@ -246,13 +246,13 @@ export default function Reels() {
 
   if (!d.account) {
     return (
-      <s-page heading="ReelStage">
+      <s-page heading="VP-ReelStage">
         <s-section heading="Connect your Instagram">
           <s-stack gap="base">
             {d.setupError && <s-banner tone="critical">{d.setupError}</s-banner>}
             <s-paragraph>
               Show your Instagram reels on your store. Connect your Instagram account, choose the reels you like, and add the
-              “ReelStage reels” block to any page in the theme editor.
+              “VP-ReelStage reels” block to any page in the theme editor.
             </s-paragraph>
             <s-paragraph>
               You will sign in on Meta’s own page with the Facebook account that manages your Facebook Page. This app never
@@ -279,7 +279,7 @@ export default function Reels() {
   const failed = d.selected.filter((s) => s.status === "failed");
 
   return (
-    <s-page heading="ReelStage">
+    <s-page heading="VP-ReelStage">
       <s-section heading="Instagram account">
         <s-stack direction="inline" gap="base">
           <s-paragraph>
@@ -411,7 +411,7 @@ export default function Reels() {
             <s-link href={editorUrl} target="_blank">
               open the theme editor
             </s-link>{" "}
-            → the “ReelStage reels” block is added to your home page → Save.
+            → the “VP-ReelStage reels” block is added to your home page → Save.
           </s-paragraph>
         </s-stack>
       </s-section>

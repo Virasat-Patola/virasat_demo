@@ -17,7 +17,7 @@ export default function Help() {
       <s-section heading="1. Choose your reels">
         <s-paragraph>
           On the Reels page, connect Instagram, tick the reels you want and click Save. By default the reels play straight from
-          Instagram, and ReelStage keeps their links up to date. If you prefer, choose “Copy to Shopify Files” on the Reels page
+          Instagram, and VP-ReelStage keeps their links up to date. If you prefer, choose “Copy to Shopify Files” on the Reels page
           to keep a copy of each reel in your store’s Files (Content → Files).
         </s-paragraph>
         <s-paragraph>
@@ -27,7 +27,7 @@ export default function Help() {
       </s-section>
       <s-section heading="2. Add the block to a page">
         <s-stack gap="base">
-          <s-paragraph>The “ReelStage reels” block works in any Online Store 2.0 theme. Add it where you want:</s-paragraph>
+          <s-paragraph>The “VP-ReelStage reels” block works in any Online Store 2.0 theme. Add it where you want:</s-paragraph>
           <s-stack direction="inline" gap="base">
             <s-button href={home} target="_blank">Add to home page</s-button>
             <s-button href={product} target="_blank">Add to product pages</s-button>

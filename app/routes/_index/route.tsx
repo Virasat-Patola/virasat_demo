@@ -3,7 +3,7 @@ import type { LinksFunction, LoaderFunctionArgs, MetaFunction } from "react-rout
 import { redirect, useLoaderData } from "react-router";
 import { SiteHeader } from "../../components/SiteHeader";
 
-const NAME = "ReelStage";
+const NAME = "VP-ReelStage";
 const B = import.meta.env.BASE_URL;
 
 export const meta: MetaFunction = () => [
@@ -11,7 +11,7 @@ export const meta: MetaFunction = () => [
   {
     name: "description",
     content:
-      "ReelStage is a Shopify app by Virasat Patola Emporium. Connect your Instagram professional account, pick your reels and show them on your Shopify store in a video carousel.",
+      "VP-ReelStage is a Shopify app by Virasat Patola Emporium. Connect your Instagram professional account, pick your reels and show them on your Shopify store in a video carousel.",
   },
 ];
 
@@ -34,20 +34,20 @@ export const loader = async ({ request }: LoaderFunctionArgs) => {
 };
 
 const STEPS: [string, string][] = [
-  ["Install the app", "Add ReelStage to your Shopify store."],
+  ["Install the app", "Add VP-ReelStage to your Shopify store."],
   ["Connect Instagram", "Log in on Meta’s own page and approve access. We never see your password."],
   ["Pick your reels", "Tick the reels you want, put them in order, and save."],
-  ["Add the block", "One click opens your theme editor with the ReelStage block ready to place on any page."],
+  ["Add the block", "One click opens your theme editor with the VP-ReelStage block ready to place on any page."],
   ["Match your brand", "Change the heading, card size, corners and autoplay in the theme editor, then save."],
 ];
 
 const FEATURES: [string, string][] = [
   ["Centre-stage carousel", "The playing reel sits in the middle and moves on to the next when it ends, in a loop. Swipe, pause and sound controls work on phones."],
   ["You choose what shows", "Only the reels you tick appear, in the order you set. Add older reels by pasting their Instagram link."],
-  ["Always working links", "Reels play from Instagram and ReelStage keeps their links fresh. Or copy them into your own Shopify Files instead."],
+  ["Always working links", "Reels play from Instagram and VP-ReelStage keeps their links fresh. Or copy them into your own Shopify Files instead."],
   ["Any Online Store 2.0 theme", "A theme app block, so there is no code to edit and nothing left behind when you remove it."],
   ["Home or product pages", "Place the reels on your home page, product pages or any other page template."],
-  ["Read-only on Instagram", "ReelStage only reads your own posts. It never posts, comments or changes anything on Instagram."],
+  ["Read-only on Instagram", "VP-ReelStage only reads your own posts. It never posts, comments or changes anything on Instagram."],
 ];
 
 export default function Landing() {
@@ -68,7 +68,7 @@ export default function Landing() {
             <p className="eyebrow">{NAME} – Instagram reels for Shopify</p>
             <h1>Your Instagram reels, playing on your Shopify store.</h1>
             <p className="lead">
-              Connect your Instagram professional account, pick the reels you want, and ReelStage shows them on your store in a
+              Connect your Instagram professional account, pick the reels you want, and VP-ReelStage shows them on your store in a
               centre-stage video carousel that fits your theme.
             </p>
             <p className="maker">
@@ -89,7 +89,7 @@ export default function Landing() {
               <div className="meta" style={{ marginTop: 10 }}>3 reels chosen</div>
             </div>
             <div className="arrow" aria-hidden="true">
-              <img src={`${B}favicon.ico`} alt="" width={44} height={44} />
+              <img src={`${B}logo-512.png`} alt="" width={44} height={44} />
             </div>
             <div className="card">
               <div className="tag tag-draft">On your store</div>
@@ -121,7 +121,7 @@ export default function Landing() {
       </section>
 
       <section id="features" className="wrap section">
-        <h2>What ReelStage does</h2>
+        <h2>What VP-ReelStage does</h2>
         <div className="features">
           {FEATURES.map(([t, d]) => (
             <div key={t} className="feature">
@@ -165,7 +165,7 @@ export default function Landing() {
         <p>
           © {new Date().getFullYear()} {company}. {NAME} is a Shopify app.
         </p>
-        <p>Instagram is a trademark of Meta Platforms, Inc. ReelStage uses Meta’s API, but is not endorsed or certified by Meta.</p>
+        <p>Instagram is a trademark of Meta Platforms, Inc. VP-ReelStage uses Meta’s API, but is not endorsed or certified by Meta.</p>
       </footer>
     </div>
   );

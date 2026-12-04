@@ -1,6 +1,6 @@
-# ReelStage – App Store listing draft
+# VP-ReelStage – App Store listing draft
 
-**App name:** ReelStage – Video Reels Carousel
+**App name:** VP-ReelStage – Video Reels Carousel
 **Tagline (max 62 chars):** Show your Instagram reels in a centre-stage video carousel
 
 ## Description

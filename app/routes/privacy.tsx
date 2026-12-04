@@ -2,7 +2,7 @@ import type { LinksFunction, MetaFunction } from "react-router";
 import { useLoaderData } from "react-router";
 import { SiteHeader } from "../components/SiteHeader";
 
-export const meta: MetaFunction = () => [{ title: "Privacy policy – ReelStage" }];
+export const meta: MetaFunction = () => [{ title: "Privacy policy – VP-ReelStage" }];
 
 const UPDATED = "2 December 2026";
 
@@ -22,10 +22,10 @@ export default function Privacy() {
     <div style={{ background: "#FBF7F2", minHeight: "100vh", color: "#2B1A1D" }}>
     <SiteHeader contact={CONTACT} />
     <main style={{ maxWidth: 760, margin: "0 auto", padding: "40px 20px 48px", fontFamily: "Inter, system-ui, sans-serif", lineHeight: 1.65 }}>
-      <h1 style={{ fontSize: 30, fontFamily: "Lora, Georgia, serif", color: "#4E1521", lineHeight: 1.25 }}>Privacy policy – ReelStage</h1>
+      <h1 style={{ fontSize: 30, fontFamily: "Lora, Georgia, serif", color: "#4E1521", lineHeight: 1.25 }}>Privacy policy – VP-ReelStage</h1>
       <p>Last updated: {UPDATED}</p>
       <p>
-        ReelStage (“the app”), operated by {company}, lets Shopify merchants show reels from their own Instagram professional account on their
+        VP-ReelStage (“the app”), operated by {company}, lets Shopify merchants show reels from their own Instagram professional account on their
         Shopify store. This policy explains what information the app uses and why.
       </p>
 
@@ -62,7 +62,7 @@ export default function Privacy() {
 
       <h2 style={h2}>How long we keep it</h2>
       <ul>
-        <li>When the merchant clicks Disconnect (or removes ReelStage in their Facebook or Instagram settings), the Instagram token and account details are deleted immediately, and reels played from Instagram are removed from the store.</li>
+        <li>When the merchant clicks Disconnect (or removes VP-ReelStage in their Facebook or Instagram settings), the Instagram token and account details are deleted immediately, and reels played from Instagram are removed from the store.</li>
         <li>When the app is uninstalled, the Instagram token, account details and reel list are deleted immediately; Shopify’s
           shop-redact request removes any remaining store data.</li>
         <li>Reels already copied into the merchant’s Shopify Files belong to the merchant and stay there until they delete them.</li>
@@ -81,7 +81,7 @@ export default function Privacy() {
       </p>
 
       <p style={{ marginTop: 40, color: "#666", fontSize: 14 }}>
-        Instagram is a trademark of Meta Platforms, Inc. ReelStage uses Meta’s API, but is not endorsed or certified by Meta.
+        Instagram is a trademark of Meta Platforms, Inc. VP-ReelStage uses Meta’s API, but is not endorsed or certified by Meta.
       </p>
       <p style={{ marginTop: 32 }}>
         <a href={import.meta.env.BASE_URL} style={{ color: "#661F2D", fontWeight: 600 }}>← Back to home page</a>

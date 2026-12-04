@@ -1,6 +1,6 @@
-# ReelStage
+# VP-ReelStage
 
-A public Shopify app: merchants connect their Instagram Business/Creator account, pick reels, and show them on their store with the **ReelStage reels** theme block.
+A public Shopify app: merchants connect their Instagram Business/Creator account, pick reels, and show them on their store with the **VP-ReelStage reels** theme block.
 
 ## How it works
 
