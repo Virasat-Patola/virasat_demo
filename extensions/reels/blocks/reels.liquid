@@ -154,6 +154,15 @@
       {%- endif -%}
     {%- endif -%}
   </div>
+  <a class="vr__mark" href="https://www.vpcommerce.tech/reelstage" target="_blank" rel="noopener" title="VP-ReelStage" aria-label="VP-ReelStage">
+    <img src="{{ 'vp-mark.png' | asset_url }}" alt="VP-ReelStage" width="24" height="24" loading="lazy">
+  </a>
+  <style>
+    #vr-{{ uid }} { position: relative; }
+    #vr-{{ uid }} .vr__mark { position: absolute; right: 16px; bottom: 12px; width: 24px; height: 24px; line-height: 0; opacity: .35; transition: opacity .2s; }
+    #vr-{{ uid }} .vr__mark:hover, #vr-{{ uid }} .vr__mark:focus-visible { opacity: .8; }
+    #vr-{{ uid }} .vr__mark img { width: 24px; height: 24px; border-radius: 50%; display: block; }
+  </style>
 </section>
 
 <script src="{{ 'reels.js' | asset_url }}" defer></script>

@@ -20,9 +20,18 @@ export default function App() {
         <s-link href="/app/help">How to show reels</s-link>
       </s-app-nav>
       <Outlet />
-      <p style={{ textAlign: "center", margin: "8px 0 24px", fontSize: 12, color: "#616161" }}>
+      <p
+        style={{
+          textAlign: "center",
+          margin: "8px 0 24px",
+          fontSize: 12,
+          color: "#8a8a8a",
+          opacity: 0.8,
+          fontFamily: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+        }}
+      >
         Powered by{" "}
-        <a href="https://www.virasatpatola.com" target="_blank" rel="noopener" style={{ color: "#661F2D", fontWeight: 600 }}>
+        <a href="https://www.virasatpatola.com" target="_blank" rel="noopener" style={{ color: "#8a5a63", textDecoration: "none" }}>
           Virasat Patola
         </a>
       </p>

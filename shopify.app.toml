@@ -35,8 +35,8 @@ redirect_urls = [ "https://www.vpcommerce.tech/reelstage/api/auth" ]
 # Reels copied to Shopify Files come from Shopify's own CDN, which needs no entry.
 [network_access]
 allowed_sources = [ "https://*.cdninstagram.com", "https://*.fbcdn.net" ]
-# The "Watch on Instagram" and "Follow us on Instagram" links.
-allowed_navigation_hosts = [ "www.instagram.com" ]
+# The Instagram links on the reels, and the small VP-ReelStage mark.
+allowed_navigation_hosts = [ "www.instagram.com", "www.vpcommerce.tech" ]
 
 [pos]
 embedded = false
